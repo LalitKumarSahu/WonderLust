@@ -28,6 +28,8 @@ It’s built using Node.js, Express.js, MongoDB, and EJS, following the MVC arch
 Frontend: EJS, Bootstrap, CSS
 Backend: Node.js, Express.js
 Database: MongoDB (Mongoose ODM)
+Authentication: Passport.js
+Validation: Joi
 Tools: Nodemon, Cloudinary (if used for image upload)
 
 📦 Installation & Setup
@@ -46,10 +48,34 @@ Install dependencies
 
 npm install
 
+Create .env file
+
+NODE_ENV=development
+PORT=3000
+ATLASDB_URL=your_mongodb_connection_string
+SECRET=your_secret_key
+CLOUD_NAME=your_cloudinary_cloud_name
+CLOUD_API_KEY=your_cloudinary_api_key
+CLOUD_API_SECRET=your_cloudinary_api_secret
+
+Initialize database
+
+npm run init
 
 Run the app
 
 nodemon app.js
+
+
+📁 Project Structure
+wanderlust/
+├── controllers/      # Route controllers
+├── models/          # Mongoose models
+├── routes/          # Express routes
+├── views/           # EJS templates
+├── public/          # Static files
+├── middleware.js    # Custom middleware
+└── app.js          # Main application file
 
 
 (App will start locally — open in your browser at http://localhost:3000 or the port you configured.)
